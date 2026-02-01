@@ -10,6 +10,8 @@ pat1jan28 / Password1 --> Health Tracker --> Vitals / Monitor Vitals / Lab Repor
 
 # WISE Clinical Research Assistant  - Chrome Plugin
 ## Repository Link: 
+### Download link: https://github.com/wiseaihub/Clinician/archive/refs/heads/main.zip
+### URL: https://github.com/wiseaihub/Clinician.git
 
 ### Recommendations for Patients
 Suggest Diet and Lab Tests based on vitals
